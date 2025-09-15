@@ -1,0 +1,28 @@
+@media (max-width: 767px) {
+
+	.min {
+		padding: 120px 20px;
+		text-align: start;
+	}
+
+	.contint  {
+			padding: 10px;
+		}
+
+
+		.inner {
+			padding: 20px;
+		}
+
+		.contint h2 {
+			margin-left: 20px;
+		}
+
+
+    h1 {
+    	font-size: 60px;
+    }
+	h2 {
+		font-size: 30px;
+	}
+}
